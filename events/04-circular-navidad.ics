@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-PT2H
+END:VALARM
+DTSTAMP:20261130T163558Z
+DESCRIPTION:适用: 预备班（Preparatory）\n家长: 陪同孩子于12
+ 月11日（周五）前往芭蕾教室参加开放课，并协助孩子按
+ 要求着装\n孩子准备: 需穿着符合要求的节日风格便装\n
+ 报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.go
+ ogle.com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
+DTEND:20261211T104500Z
+LOCATION:Aula de ballet
+DTSTART:20261211T091500Z
+SUMMARY:圣诞主题活动通知 / CIRCULAR NAVIDAD
+UID:6be9a2ea51b51cee@school_helper
+END:VEVENT
+END:VCALENDAR

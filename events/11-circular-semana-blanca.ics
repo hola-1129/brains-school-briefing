@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-PT2H
+END:VALARM
+DTSTAMP:20261130T163558Z
+DESCRIPTION:适用: 中学部\n家长: 在12月15日前通过指定平台
+ 完成报名、缴费并提交授权书和滑雪问卷\n孩子准备: 完
+ 成线上报名、签署授权书、填写滑雪问卷\n报名: 是\n付
+ 款: 是\n费用: 滑雪：895欧元；单板滑雪：925欧元\n截止: 2
+ 026-12-15\n原文: https://drive.google.com/file/d/1QpwEMOwnJjXbjoAh1jJrH3
+ NCpypqjamv/view?usp=drive_link
+DTEND:20270214T193000Z
+LOCATION:Valle de la Cerdanya (Pirineo español y francés)
+DTSTART:20270214T080000Z
+SUMMARY:白色周活动通知 / CIRCULAR SEMANA BLANCA
+UID:3057a78e60468ab2@school_helper
+END:VEVENT
+END:VCALENDAR

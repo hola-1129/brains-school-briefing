@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-PT2H
+END:VALARM
+DTSTAMP:20261130T163558Z
+DESCRIPTION:适用: 中学部\n家长: 填写学生及家长信息、勾选
+ 滑雪/单板选项、在1月缴费截止日前完成110 €预订费支
+ 付、签署并返还本授权书\n孩子准备: 需携带个人滑雪/单
+ 板装备及保暖衣物；学校提供住宿、交通、教学与保险\n
+ 报名: 是\n付款: 是\n费用: 共895 €（滑雪）或925 €（单
+ 板滑雪），含110 €不可退订金\n截止: 2027-01-31\n原文: http
+ s://drive.google.com/file/d/1C6mXGxUJOEk3Mn0hpUFEc7izUcY-AYRo/view?usp=dri
+ ve_link
+DTEND:20270214T235900Z
+LOCATION:Valle de la Cerdanya
+DTSTART:20270214T000000Z
+SUMMARY:白色周活动通知 / CIRCULAR SEMANA BLANCA
+UID:a8bbc0eede68148c@school_helper
+END:VEVENT
+END:VCALENDAR

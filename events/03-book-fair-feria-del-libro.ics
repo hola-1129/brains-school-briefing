@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School Helper 提醒
+TRIGGER:-PT2H
+END:VALARM
+DTSTAMP:20261130T163558Z
+DESCRIPTION:适用: 幼儿园与小学部\n家长: 为小学生准备装有
+ 现金的信封；幼儿园家长如愿陪同，请按指定时段到校\n
+ 孩子准备: 小学生需自带装有现金的信封；幼儿园生无需
+ 特别准备\n报名: 原文未说明\n付款: 是\n费用: 需自备购
+ 书现金（金额未说明）\n原文: https://drive.google.com/file/d/1Y
+ J0610Ca8lJl4RKKyER54tpRa8v8Rtdh/view?usp=drive_link
+DTEND:20261201T173000Z
+LOCATION:school
+DTSTART:20261201T084500Z
+SUMMARY:图书展销会 / BOOK FAIR / FERIA DEL LIBRO
+UID:2e18d0071652bdb1@school_helper
+END:VEVENT
+END:VCALENDAR
