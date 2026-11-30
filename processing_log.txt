@@ -1,6 +1,6 @@
 School Helper 处理日志
-生成时间: 2026-11-30T17:35:58
-周次:     Semana: 26 de OCTUBRE 2026  (2026-W44)
+生成时间: 2026-11-30T18:22:10
+周次:     Semana:30 DE NOVIEMBRE 2026  (2026-W49)
 输入 PDF: fpsypj_Briefing_Semanal_30_NOVIEMBRE.pdf
 
 链接总数:   13
@@ -34,11 +34,11 @@ LLM 抽取成功: 13
     报名:   原文未说明
 
 [4] CIRCULAR NAVIDAD
-    stage:  PREPARATORY –
+    stage:  PREPARATORY – 2º PRIMARIA
     url:    https://drive.google.com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
     status: ok (http=None)
-    分类:   Preparatory
-    日期:   2026-12-11
+    分类:   Primaria / 小学 / Preparatory
+    日期:   2026-12-10
     报名:   原文未说明
 
 [5] CIRCULAR NAVIDAD
@@ -47,7 +47,7 @@ LLM 抽取成功: 13
     status: ok (http=None)
     分类:   Primaria / 小学
     日期:   2026-12-16
-    报名:   原文未说明
+    报名:   否
 
 [6] CIRCULAR SEMANA BLANCA
     stage:  PRIMARIA
@@ -58,31 +58,31 @@ LLM 抽取成功: 13
     报名:   是
 
 [7] CIRCULAR SEMANA BLANCA
-    stage:  
+    stage:  PRIMARIA
     url:    https://drive.google.com/file/d/1OsZeRd0OczYeYKnQpavb6lvae4CYujzS/view?usp=drive_link
     status: ok (http=None)
-    分类:   仅供了解的信息
+    分类:   Primaria / 小学
     日期:   (原文未说明)
     报名:   是
 
 [8] DOCUMENTS /DOCUMENTOS SEMANA BLANCA
-    stage:  
+    stage:  PRIMARIA
     url:    https://drive.google.com/file/d/1U5zpTmbR7M-yzIcI5B9dIGW6xx2XCOMV/view?usp=drive_link
     status: ok (http=None)
-    分类:   仅供了解的信息
+    分类:   Primaria / 小学
     日期:   (原文未说明)
     报名:   是
 
 [9] INSCRIPTION / INSCRIPCION SEMANA BLANCA
-    stage:  
+    stage:  PRIMARIA
     url:    https://drive.google.com/file/d/18OlhN2ZfR9Eh02EYLO9z4joJH4gjVP-4/view?usp=drive_link
     status: ok (http=None)
-    分类:   仅供了解的信息
-    日期:   2026-02-11
+    分类:   Primaria / 小学
+    日期:   2027-02-11
     报名:   原文未说明
 
 [10] HOJA DE SALIDA SEMANA BLANCA
-    stage:  
+    stage:  PRIMARIA
     url:    https://drive.google.com/file/d/1v4a-QYnRtVhm2ctJMQlm1pNivt02m-Jp/view?usp=drive_link
     status: ok (http=None)
     分类:   Primaria / 小学
@@ -98,7 +98,7 @@ LLM 抽取成功: 13
     报名:   是
 
 [12] CIRCULAR SEMANA BLANCA
-    stage:  
+    stage:  SECUNDARIA
     url:    https://drive.google.com/file/d/1C6mXGxUJOEk3Mn0hpUFEc7izUcY-AYRo/view?usp=drive_link
     status: ok (http=None)
     分类:   ESO / 中学

@@ -12,19 +12,17 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T163558Z
-DESCRIPTION:家长: 准备学生全部所需物品；打印并提交社保
- 卡复印件；如有特殊用药，于2月11日出发当日亲手交给
- 带队老师\n孩子准备: 需自行准备全部列明物品；有特殊
- 用药的学生须在出发当日交予老师；建议所有衣物和物
- 品贴标签\n报名: 原文未说明\n付款: 原文未说明\n原文: ht
- tps://drive.google.com/file/d/18OlhN2ZfR9Eh02EYLO9z4joJH4gjVP-4/view?usp=d
- rive_link
-DTEND:20260211T111500Z
+DTSTAMP:20261130T172210Z
+DESCRIPTION:适用: 小学部\n孩子准备: 需自行准备全部列明物
+ 品，并于出发当日将特殊药品交予老师；建议所有个人
+ 物品贴标签\n报名: 原文未说明\n付款: 原文未说明\n原文:
+  https://drive.google.com/file/d/18OlhN2ZfR9Eh02EYLO9z4joJH4gjVP-4/view?us
+ p=drive_link
+DTEND:20270211T111500Z
 LOCATION:Garaje del colegio (ida) / Hotel y SPA 'JACETANIA'\, Jaca
-DTSTART:20260211T111500Z
+DTSTART:20270211T111500Z
 SUMMARY:白色周（滑雪营）报名通知 / INSCRIPTION / INSCRIPCION SE
  MANA BLANCA
-UID:75e76f9cdad557bf@school_helper
+UID:de64ede8f685dcbd@school_helper
 END:VEVENT
 END:VCALENDAR

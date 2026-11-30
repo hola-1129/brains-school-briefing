@@ -12,16 +12,16 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T163558Z
-DESCRIPTION:适用: 预备班（Preparatory）\n家长: 陪同孩子于12
- 月11日（周五）前往芭蕾教室参加开放课，并协助孩子按
- 要求着装\n孩子准备: 需穿着符合要求的节日风格便装\n
- 报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.go
- ogle.com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
-DTEND:20261211T104500Z
+DTSTAMP:20261130T172210Z
+DESCRIPTION:适用: 学前班至二年级\n家长: 家长需按时到校参
+ 加开放戏剧课，并协助孩子按班级要求穿戴指定服装\n孩
+ 子准备: 按班级要求穿戴指定服装参与戏剧工作坊及短剧
+ 表演\n报名: 原文未说明\n付款: 否\n原文: https://drive.google
+ .com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
+DTEND:20261210T114500Z
 LOCATION:Aula de ballet
-DTSTART:20261211T091500Z
+DTSTART:20261210T091500Z
 SUMMARY:圣诞主题活动通知 / CIRCULAR NAVIDAD
-UID:6be9a2ea51b51cee@school_helper
+UID:5f6a80a4eae3aa6a@school_helper
 END:VEVENT
 END:VCALENDAR

@@ -12,19 +12,19 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T163558Z
-DESCRIPTION:适用: 小学5、6年级学生\n家长: 填写并提交《报
- 名及授权表》至 actividadescomplementarias@colegiobrains.com；确
- 认1月账单中扣除100欧元定金\n孩子准备: 不带手机或电子
- 设备；填写并提交《报名及授权表》\n报名: 是\n付款: 是
- \n费用: €760（含100欧元定金，1月账单扣缴；余款2月账
- 单扣缴）\n截止: 2026-12-15\n原文: https://drive.google.com/file/d/
- 13mjrMqensr0JywlhZ_kFlPhlPR1M3Hha/view?usp=drive_link
+DTSTAMP:20261130T172210Z
+DESCRIPTION:适用: 小学部（5–6年级）\n家长: 填写并发送《
+ 报名及授权表》至 actividadescomplementarias@colegiobrains.com；
+ 确保1月账单中支付100欧元定金\n孩子准备: 不带手机或电
+ 子设备；需填写并提交《报名及授权表》\n报名: 是\n付
+ 款: 是\n费用: €760（含100欧元定金，1月账单扣款；余款2
+ 月账单扣款）\n截止: 2026-12-15\n原文: https://drive.google.com/f
+ ile/d/13mjrMqensr0JywlhZ_kFlPhlPR1M3Hha/view?usp=drive_link
 DTEND:20270211T111500Z
-LOCATION:Astún ski resort\, Hotel y Spa Jacetania 3* in Jaca\, Huesca
+LOCATION:Astún ski resort\; Hotel y Spa Jacetania 3*\, Jaca\, Huesca
 DTSTART:20270211T111500Z
 SUMMARY:第31届Brains“白色周”滑雪活动——小学5、6年级 / 
- 31st BRAINS "SEMANA BLANCA" – PRIMARY 5 & 6
-UID:ffb3f460f58be0d4@school_helper
+ 31st BRAINS “SEMANA BLANCA” – PRIMARY 5 & 6
+UID:aad20b1249ca8bf6@school_helper
 END:VEVENT
 END:VCALENDAR

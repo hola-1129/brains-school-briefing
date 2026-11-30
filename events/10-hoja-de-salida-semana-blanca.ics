@@ -13,16 +13,15 @@ DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
 DTSTART;VALUE=DATE:20270211
-DTSTAMP:20261130T163558Z
-DESCRIPTION:适用: 小学部\n家长: 签署授权书并缴纳100欧元定
- 金（2027年1月账单扣款），勾选并授权2月账单扣缴660欧
- 元尾款\n孩子准备: 滑雪装备（学校未说明是否统一提供
- ，家长需自行确认）\n报名: 是\n付款: 是\n费用: 总计760
- 欧元（含100欧元定金+660欧元尾款）\n截止: 2027-02-08\n原文
- : https://drive.google.com/file/d/1v4a-QYnRtVhm2ctJMQlm1pNivt02m-Jp/view?u
- sp=drive_link
+DTSTAMP:20261130T172210Z
+DESCRIPTION:适用: 小学部\n家长: 填写并签署本授权书；确保
+ 1月和2月学校账单能扣款（共760€）；如父母分居，需双
+ 签或两份独立授权\n报名: 是\n付款: 是\n费用: 总计760€
+ （含100€定金+660€尾款）\n截止: 2027-02-08\n原文: https://dr
+ ive.google.com/file/d/1v4a-QYnRtVhm2ctJMQlm1pNivt02m-Jp/view?usp=drive_lin
+ k
 LOCATION:Astún
-SUMMARY:白色周出行通知与授权书 / HOJA DE SALIDA SEMANA BLANCA
-UID:18f730829c8a96aa@school_helper
+SUMMARY:白色周出行申请与授权书 / HOJA DE SALIDA SEMANA BLANCA
+UID:9b845d33e5effa3c@school_helper
 END:VEVENT
 END:VCALENDAR
