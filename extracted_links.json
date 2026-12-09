@@ -7,7 +7,7 @@
       "stage": "GENERAL",
       "url": "https://drive.google.com/file/d/1eOnMJrWYUGdPppyQEuK0BclflZc_NklT/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "全校通用通知"
@@ -20,7 +20,7 @@
       "stage": "1º PRIMARIA",
       "url": "https://drive.google.com/file/d/100SFesTEF-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "Primaria / 小学"
@@ -33,12 +33,12 @@
       "stage": "5º - 6º PRIMARIA",
       "url": "https://drive.google.com/file/d/1g3_3CcOHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "Primaria / 小学"
       ],
-      "parent_action_needed": false,
+      "parent_action_needed": true,
       "extracted": true
     },
     {
@@ -46,7 +46,7 @@
       "stage": "1º ESO",
       "url": "https://drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "ESO / 中学"
@@ -59,7 +59,7 @@
       "stage": "1ºESO",
       "url": "https://drive.google.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "ESO / 中学"
@@ -72,7 +72,7 @@
       "stage": "4ºESO - 1ºBACH",
       "url": "https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=sharing",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "ESO / 中学"
@@ -83,12 +83,12 @@
     {
       "title": "EXAM -LAB 2026/27",
       "stage": "1ºBACH PROFICIENCY",
-      "url": "https://drive.google.com/file/d/1-N3PZQOYmp6mzJbnLDR4LQxiO-5kjTm-/view?usp=drive_link",
+      "url": "https://drive.google.com/file/d/1-YbJtRv6YaWEGThUSxCHydEXl7ePmjF9/view?usp=drive_link",
       "status": "ok",
       "http_status": 200,
       "error": "",
       "categories": [
-        "仅供了解的信息"
+        "Bachillerato / 高中"
       ],
       "parent_action_needed": true,
       "extracted": true
@@ -98,7 +98,7 @@
       "stage": "ESO / BACHILLERATO",
       "url": "https://drive.google.com/file/d/1I4xwDDScjTn193ZNcdIAtNxLBGE0Tvfk/view?usp=drive_link",
       "status": "ok",
-      "http_status": 200,
+      "http_status": null,
       "error": "",
       "categories": [
         "ESO / 中学",

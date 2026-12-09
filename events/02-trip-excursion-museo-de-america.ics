@@ -12,10 +12,10 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 一年级（1º Primaria）\n报名: 原文未说明\n
- 付款: 原文未说明\n原文: https://drive.google.com/file/d/100SFesTE
- F-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 一年级（小学）\n报名: 原文未说明\n付款:
+  原文未说明\n原文: https://drive.google.com/file/d/100SFesTEF-pQRl8
+ lEZj4N9GDiDEXBb6F/view?usp=drive_link
 DTEND:20261211T120000Z
 LOCATION:Museo de América\, Avenida de los Reyes Católicos\, 6\, Madrid (
  28040)

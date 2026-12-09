@@ -12,19 +12,19 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 4年级初中毕业班（4º ESO）与1年级高中（1
- º BACH）修读宗教课的学生\n家长: 协助孩子捐赠卫生用品
- 或食品（非强制，但被明确呼吁）\n孩子准备: 无需学生
- 自行准备物品；学校提供野餐（pícnic）\n报名: 原文未说
- 明\n付款: 否\n费用: 本次活动由学校全额资助\n原文: https
- ://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=shar
- ing
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 4年级初中（ESO）与1年级高中（Bachillerato
+ ）修读宗教课的学生\n家长: 为孩子准备捐赠物资（卫生
+ 用品或零食），并确保孩子当天按时到校\n孩子准备: 无
+ 需学生特别准备；但鼓励家庭捐赠物资\n报名: 原文未说
+ 明\n付款: 否\n费用: 学校全额资助，学生无需付费\n原文:
+  https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?us
+ p=sharing
 DTEND:20261214T160000Z
 LOCATION:Casa Cuna y Belén Monumental de San Lorenzo de El Escorial
 DTSTART:20261214T091500Z
-SUMMARY: Casa Cuna 与埃斯科里亚尔圣洛伦索巨型圣诞马槽参
- 观活动（2026） / SALIDA CASA - CUNA 2026
+SUMMARY: Casa Cuna 与埃斯科里亚尔圣洛伦索圣诞马槽参观活
+ 动（2026） / SALIDA CASA - CUNA 2026
 UID:950e46ef63771d4f@school_helper
 END:VEVENT
 END:VCALENDAR

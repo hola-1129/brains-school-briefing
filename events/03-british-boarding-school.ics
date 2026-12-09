@@ -12,10 +12,12 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 小学五年级至六年级学生家长\n报名: 否\n
- 付款: 原文未说明\n原文: https://drive.google.com/file/d/1g3_3CcOH
- tkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 小学五年级至六年级学生家长\n家长: 参加
+ 1月14日15:00线上说明会；如有个性化咨询需求，需主动邮
+ 件联系Elia Sánchez预约一对一视频通话\n报名: 原文未说明
+ \n付款: 原文未说明\n原文: https://drive.google.com/file/d/1g3_3Cc
+ OHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
 DTEND:20270114T150000Z
 LOCATION:online meeting
 DTSTART:20270114T150000Z

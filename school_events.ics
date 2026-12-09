@@ -12,10 +12,10 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 一年级（1º Primaria）\n报名: 原文未说明\n
- 付款: 原文未说明\n原文: https://drive.google.com/file/d/100SFesTE
- F-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 一年级（小学）\n报名: 原文未说明\n付款:
+  原文未说明\n原文: https://drive.google.com/file/d/100SFesTEF-pQRl8
+ lEZj4N9GDiDEXBb6F/view?usp=drive_link
 DTEND:20261211T120000Z
 LOCATION:Museo de América\, Avenida de los Reyes Católicos\, 6\, Madrid (
  28040)
@@ -34,15 +34,15 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 1年级初中（1ºESO）B班与D班法语选修学生\
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 1年级初中（1ºESO）B班和D班法语选修学生\
  n报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.g
  oogle.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link
 DTEND:20261217T130000Z
 LOCATION:Alliance Française\, Madrid
 DTSTART:20261217T100000Z
-SUMMARY:赴法语联盟（Alianza Francesa）课外活动——1ºESO B班
- 与D班 / SALIDA ALIANZA FRANCESA 1ºB Y 1ºD
+SUMMARY:法国文化协会（Alliance Française）法语工作坊外出活
+ 动（1ºB与1ºD班） / SALIDA ALIANZA FRANCESA 1ºB Y 1ºD
 UID:31a43ce7cbf4ba8e@school_helper
 END:VEVENT
 BEGIN:VEVENT
@@ -56,10 +56,12 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 小学五年级至六年级学生家长\n报名: 否\n
- 付款: 原文未说明\n原文: https://drive.google.com/file/d/1g3_3CcOH
- tkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 小学五年级至六年级学生家长\n家长: 参加
+ 1月14日15:00线上说明会；如有个性化咨询需求，需主动邮
+ 件联系Elia Sánchez预约一对一视频通话\n报名: 原文未说明
+ \n付款: 原文未说明\n原文: https://drive.google.com/file/d/1g3_3Cc
+ OHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
 DTEND:20270114T150000Z
 LOCATION:online meeting
 DTSTART:20270114T150000Z
@@ -77,19 +79,19 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 4年级初中毕业班（4º ESO）与1年级高中（1
- º BACH）修读宗教课的学生\n家长: 协助孩子捐赠卫生用品
- 或食品（非强制，但被明确呼吁）\n孩子准备: 无需学生
- 自行准备物品；学校提供野餐（pícnic）\n报名: 原文未说
- 明\n付款: 否\n费用: 本次活动由学校全额资助\n原文: https
- ://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=shar
- ing
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 4年级初中（ESO）与1年级高中（Bachillerato
+ ）修读宗教课的学生\n家长: 为孩子准备捐赠物资（卫生
+ 用品或零食），并确保孩子当天按时到校\n孩子准备: 无
+ 需学生特别准备；但鼓励家庭捐赠物资\n报名: 原文未说
+ 明\n付款: 否\n费用: 学校全额资助，学生无需付费\n原文:
+  https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?us
+ p=sharing
 DTEND:20261214T160000Z
 LOCATION:Casa Cuna y Belén Monumental de San Lorenzo de El Escorial
 DTSTART:20261214T091500Z
-SUMMARY: Casa Cuna 与埃斯科里亚尔圣洛伦索巨型圣诞马槽参
- 观活动（2026） / SALIDA CASA - CUNA 2026
+SUMMARY: Casa Cuna 与埃斯科里亚尔圣洛伦索圣诞马槽参观活
+ 动（2026） / SALIDA CASA - CUNA 2026
 UID:950e46ef63771d4f@school_helper
 END:VEVENT
 BEGIN:VEVENT
@@ -103,15 +105,16 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 1年级初中（1º ESO）A班和C班法语选修学生
- \n报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.
- google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 1年级初中（1ºESO）A班与C班（法语选修学
+ 生）\n报名: 原文未说明\n付款: 原文未说明\n原文: https://
+ drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_l
+ ink
 DTEND:20261215T130000Z
 LOCATION:Alliance Française\, Madrid
 DTSTART:20261215T100000Z
-SUMMARY:法国文化协会（Alianza Francesa）法语工作坊外出活动
- （1ºA与1ºC班） / SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
+SUMMARY:法国文化中心（法语联盟）外出活动：1ºESO A班与C
+ 班 / SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
 UID:62c4eced00d35b73@school_helper
 END:VEVENT
 END:VCALENDAR

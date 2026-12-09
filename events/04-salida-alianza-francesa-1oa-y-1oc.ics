@@ -12,15 +12,16 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261209T160129Z
-DESCRIPTION:适用: 1年级初中（1º ESO）A班和C班法语选修学生
- \n报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.
- google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link
+DTSTAMP:20261209T170125Z
+DESCRIPTION:适用: 1年级初中（1ºESO）A班与C班（法语选修学
+ 生）\n报名: 原文未说明\n付款: 原文未说明\n原文: https://
+ drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_l
+ ink
 DTEND:20261215T130000Z
 LOCATION:Alliance Française\, Madrid
 DTSTART:20261215T100000Z
-SUMMARY:法国文化协会（Alianza Francesa）法语工作坊外出活动
- （1ºA与1ºC班） / SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
+SUMMARY:法国文化中心（法语联盟）外出活动：1ºESO A班与C
+ 班 / SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
 UID:62c4eced00d35b73@school_helper
 END:VEVENT
 END:VCALENDAR
