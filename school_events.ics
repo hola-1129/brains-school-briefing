@@ -12,17 +12,16 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 学前班至二年级\n家长: 家长需按时到校参
- 加开放戏剧课，并协助孩子按班级要求穿戴指定服装\n孩
- 子准备: 按班级要求穿戴指定服装参与戏剧工作坊及短剧
- 表演\n报名: 原文未说明\n付款: 否\n原文: https://drive.google
- .com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
-DTEND:20261210T114500Z
-LOCATION:Aula de ballet
-DTSTART:20261210T091500Z
-SUMMARY:圣诞主题活动通知 / CIRCULAR NAVIDAD
-UID:5f6a80a4eae3aa6a@school_helper
+DTSTAMP:20261209T160129Z
+DESCRIPTION:适用: 一年级（1º Primaria）\n报名: 原文未说明\n
+ 付款: 原文未说明\n原文: https://drive.google.com/file/d/100SFesTE
+ F-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link
+DTEND:20261211T120000Z
+LOCATION:Museo de América\, Avenida de los Reyes Católicos\, 6\, Madrid (
+ 28040)
+DTSTART:20261211T100000Z
+SUMMARY:美洲博物馆校外参观活动 / TRIP/EXCURSION MUSEO DE AMERICA
+UID:bdcdb1a2127255aa@school_helper
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -35,18 +34,16 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 中学部\n家长: 在12月15日前完成线上报名
- 并缴费；签署授权书；填写滑雪问卷\n孩子准备: 完成线
- 上报名、签署授权书、填写滑雪问卷\n报名: 是\n付款: 是
- \n费用: 滑雪：895欧元；单板滑雪：925欧元\n截止: 2026-12-1
- 5\n原文: https://drive.google.com/file/d/1QpwEMOwnJjXbjoAh1jJrH3NCpypqja
- mv/view?usp=drive_link
-DTEND:20270214T193000Z
-LOCATION:Valle de la Cerdanya (Pirineo español y francés)
-DTSTART:20270214T080000Z
-SUMMARY:白色周活动通知 / CIRCULAR SEMANA BLANCA
-UID:3b5db9e598a37d86@school_helper
+DTSTAMP:20261209T160129Z
+DESCRIPTION:适用: 1年级初中（1ºESO）B班与D班法语选修学生\
+ n报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.g
+ oogle.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link
+DTEND:20261217T130000Z
+LOCATION:Alliance Française\, Madrid
+DTSTART:20261217T100000Z
+SUMMARY:赴法语联盟（Alianza Francesa）课外活动——1ºESO B班
+ 与D班 / SALIDA ALIANZA FRANCESA 1ºB Y 1ºD
+UID:31a43ce7cbf4ba8e@school_helper
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -59,18 +56,15 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 中学部\n家长: 填写学生及家长信息，勾选
- 滑雪/单板选项，签署授权书，并于2027年1月完成110欧元
- 订金支付\n报名: 是\n付款: 是\n费用: 共895 €（滑雪）或9
- 25 €（单板滑雪），含110 €不可退订金\n截止: 2027-01-31\n
- 原文: https://drive.google.com/file/d/1C6mXGxUJOEk3Mn0hpUFEc7izUcY-AYRo/
- view?usp=drive_link
-DTEND:20270214T235900Z
-LOCATION:Valle de la Cerdanya
-DTSTART:20270214T000000Z
-SUMMARY:白色周活动通知 / CIRCULAR SEMANA BLANCA
-UID:74af09f0f384af54@school_helper
+DTSTAMP:20261209T160129Z
+DESCRIPTION:适用: 小学五年级至六年级学生家长\n报名: 否\n
+ 付款: 原文未说明\n原文: https://drive.google.com/file/d/1g3_3CcOH
+ tkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
+DTEND:20270114T150000Z
+LOCATION:online meeting
+DTSTART:20270114T150000Z
+SUMMARY:英国寄宿学校项目说明会 / BRITISH BOARDING SCHOOL
+UID:ec4079f1d8d313d3@school_helper
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -83,16 +77,20 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 三年级至六年级\n家长: 为孩子准备指定演
- 出服装\n孩子准备: 按年级准备指定服装（如白色/黑色打
- 底衣裤、防滑袜等）；三年级中Cayetana和Marcela另需自带
- 易脱卸的仙女翅膀\n报名: 否\n付款: 否\n原文: https://drive.
- google.com/file/d/1gDU6RBjXoy372hAOBZEaQ1DwaMVSOEtQ/view?usp=drive_link
-DTEND:20261216T103000Z
-DTSTART:20261216T103000Z
-SUMMARY:圣诞活动通知 / CIRCULAR NAVIDAD
-UID:153aa3a1c32c76d0@school_helper
+DTSTAMP:20261209T160129Z
+DESCRIPTION:适用: 4年级初中毕业班（4º ESO）与1年级高中（1
+ º BACH）修读宗教课的学生\n家长: 协助孩子捐赠卫生用品
+ 或食品（非强制，但被明确呼吁）\n孩子准备: 无需学生
+ 自行准备物品；学校提供野餐（pícnic）\n报名: 原文未说
+ 明\n付款: 否\n费用: 本次活动由学校全额资助\n原文: https
+ ://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=shar
+ ing
+DTEND:20261214T160000Z
+LOCATION:Casa Cuna y Belén Monumental de San Lorenzo de El Escorial
+DTSTART:20261214T091500Z
+SUMMARY: Casa Cuna 与埃斯科里亚尔圣洛伦索巨型圣诞马槽参
+ 观活动（2026） / SALIDA CASA - CUNA 2026
+UID:950e46ef63771d4f@school_helper
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -105,111 +103,15 @@ ACTION:DISPLAY
 DESCRIPTION:School Helper 提醒
 TRIGGER:-PT2H
 END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 幼儿园部与小学部\n家长: 幼儿园家长需在
- 8:45–9:30或16:00–17:30陪同孩子参加；小学家长需为孩子
- 准备装有现金的信封\n孩子准备: 幼儿园：需家长陪同；
- 小学：需自带装有现金的信封\n报名: 原文未说明\n付款: 
- 是\n原文: https://drive.google.com/file/d/1YJ0610Ca8lJl4RKKyER54tpRa8v8
- Rtdh/view?usp=drive_link
-DTEND:20261201T173000Z
-DTSTART:20261201T084500Z
-SUMMARY:图书展销会 / BOOK FAIR / FERIA DEL LIBRO
-UID:b64a94e2541fc8b7@school_helper
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-PT2H
-END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 小学部\n孩子准备: 需自行准备全部列明物
- 品，并于出发当日将特殊药品交予老师；建议所有个人
- 物品贴标签\n报名: 原文未说明\n付款: 原文未说明\n原文:
-  https://drive.google.com/file/d/18OlhN2ZfR9Eh02EYLO9z4joJH4gjVP-4/view?us
- p=drive_link
-DTEND:20270211T111500Z
-LOCATION:Garaje del colegio (ida) / Hotel y SPA 'JACETANIA'\, Jaca
-DTSTART:20270211T111500Z
-SUMMARY:白色周（滑雪营）报名通知 / INSCRIPTION / INSCRIPCION SE
- MANA BLANCA
-UID:de64ede8f685dcbd@school_helper
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-PT2H
-END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 初中部（中学阶段）学生家长\n报名: 原文
- 未说明\n付款: 否\n原文: https://drive.google.com/file/d/1CnVW3HBBq
- yhXMg5QVCzPGZl9h0haVOwP/view?usp=drive_link
-DTEND:20261216T163000Z
-LOCATION:Link
-DTSTART:20261216T153000Z
-SUMMARY:预防未成年人饮酒专题家长讲座 / PREVENTING ALCOHOL CON
- SUMTION
-UID:a0d6c0cb02ddbb31@school_helper
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-PT2H
-END:VALARM
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 小学部（5–6年级）\n家长: 填写并发送《
- 报名及授权表》至 actividadescomplementarias@colegiobrains.com；
- 确保1月账单中支付100欧元定金\n孩子准备: 不带手机或电
- 子设备；需填写并提交《报名及授权表》\n报名: 是\n付
- 款: 是\n费用: €760（含100欧元定金，1月账单扣款；余款2
- 月账单扣款）\n截止: 2026-12-15\n原文: https://drive.google.com/f
- ile/d/13mjrMqensr0JywlhZ_kFlPhlPR1M3Hha/view?usp=drive_link
-DTEND:20270211T111500Z
-LOCATION:Astún ski resort\; Hotel y Spa Jacetania 3*\, Jaca\, Huesca
-DTSTART:20270211T111500Z
-SUMMARY:第31届Brains“白色周”滑雪活动——小学5、6年级 / 
- 31st BRAINS “SEMANA BLANCA” – PRIMARY 5 & 6
-UID:aad20b1249ca8bf6@school_helper
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:School Helper 提醒
-TRIGGER:-PT2H
-END:VALARM
-DTSTART;VALUE=DATE:20270211
-DTSTAMP:20261130T172210Z
-DESCRIPTION:适用: 小学部\n家长: 填写并签署本授权书；确保
- 1月和2月学校账单能扣款（共760€）；如父母分居，需双
- 签或两份独立授权\n报名: 是\n付款: 是\n费用: 总计760€
- （含100€定金+660€尾款）\n截止: 2027-02-08\n原文: https://dr
- ive.google.com/file/d/1v4a-QYnRtVhm2ctJMQlm1pNivt02m-Jp/view?usp=drive_lin
- k
-LOCATION:Astún
-SUMMARY:白色周出行申请与授权书 / HOJA DE SALIDA SEMANA BLANCA
-UID:9b845d33e5effa3c@school_helper
+DTSTAMP:20261209T160129Z
+DESCRIPTION:适用: 1年级初中（1º ESO）A班和C班法语选修学生
+ \n报名: 原文未说明\n付款: 原文未说明\n原文: https://drive.
+ google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link
+DTEND:20261215T130000Z
+LOCATION:Alliance Française\, Madrid
+DTSTART:20261215T100000Z
+SUMMARY:法国文化协会（Alianza Francesa）法语工作坊外出活动
+ （1ºA与1ºC班） / SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
+UID:62c4eced00d35b73@school_helper
 END:VEVENT
 END:VCALENDAR

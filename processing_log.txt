@@ -1,114 +1,74 @@
 School Helper 处理日志
-生成时间: 2026-11-30T18:22:10
-周次:     Semana:30 DE NOVIEMBRE 2026  (2026-W49)
-输入 PDF: fpsypj_Briefing_Semanal_30_NOVIEMBRE.pdf
+生成时间: 2026-12-09T17:01:29
+周次:     Semana: 9 de DICIEMBRE 2026  (2026-W50)
+输入 PDF: nqdbbx_Briefing_Semanal_9_de_Diciembre.pdf
 
-链接总数:   13
-  下载成功: 13
+链接总数:   8
+  下载成功: 8
   失败/跳过: 0
-LLM 抽取成功: 13
+LLM 抽取成功: 8
 
 ----------------------------------------------------------------------
-[1] CHRISTMAS CAMPAIGN / CAMPAÑA NAVIDAD
+[1] NUTRITION & HEALTH
     stage:  GENERAL
-    url:    https://drive.google.com/file/d/134YQjuWZIKyX6iFiGnw5xtpts2dsA-wR/view?usp=drive_link
-    status: ok (http=None)
-    分类:   全校通用通知
-    日期:   (原文未说明)
-    报名:   否
-
-[2] ATTRIBUTES / ATRIBUTOS DICIEMBRE
-    stage:  GENERAL
-    url:    https://drive.google.com/file/d/1qDpM6PluqdtfMMBySI3Z_rsYoKqigRP1/view?usp=drive_link
-    status: ok (http=None)
+    url:    https://drive.google.com/file/d/1eOnMJrWYUGdPppyQEuK0BclflZc_NklT/view?usp=drive_link
+    status: ok (http=200)
     分类:   全校通用通知
     日期:   (原文未说明)
     报名:   原文未说明
 
-[3] BOOK FAIR / FERIA DEL LIBRO
-    stage:  INFANTIL Y PRIMARIA
-    url:    https://drive.google.com/file/d/1YJ0610Ca8lJl4RKKyER54tpRa8v8Rtdh/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Infantil / 幼儿园 / Primaria / 小学
-    日期:   2026-12-01
-    报名:   原文未说明
-
-[4] CIRCULAR NAVIDAD
-    stage:  PREPARATORY – 2º PRIMARIA
-    url:    https://drive.google.com/file/d/1WPvqXxPF_dPJLGqGkxtzxjbEg-wucMl7/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学 / Preparatory
-    日期:   2026-12-10
-    报名:   原文未说明
-
-[5] CIRCULAR NAVIDAD
-    stage:  3º - 6º PRIMARIA
-    url:    https://drive.google.com/file/d/1gDU6RBjXoy372hAOBZEaQ1DwaMVSOEtQ/view?usp=drive_link
-    status: ok (http=None)
+[2] TRIP/EXCURSION MUSEO DE AMERICA
+    stage:  1º PRIMARIA
+    url:    https://drive.google.com/file/d/100SFesTEF-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link
+    status: ok (http=200)
     分类:   Primaria / 小学
-    日期:   2026-12-16
+    日期:   2026-12-11
+    报名:   原文未说明
+
+[3] BRITISH BOARDING SCHOOL
+    stage:  5º - 6º PRIMARIA
+    url:    https://drive.google.com/file/d/1g3_3CcOHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
+    status: ok (http=200)
+    分类:   Primaria / 小学
+    日期:   2027-01-14
     报名:   否
 
-[6] CIRCULAR SEMANA BLANCA
-    stage:  PRIMARIA
-    url:    https://drive.google.com/file/d/13mjrMqensr0JywlhZ_kFlPhlPR1M3Hha/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
-    日期:   2027-02-11
-    报名:   是
+[4] SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
+    stage:  1º ESO
+    url:    https://drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link
+    status: ok (http=200)
+    分类:   ESO / 中学
+    日期:   2026-12-15
+    报名:   原文未说明
 
-[7] CIRCULAR SEMANA BLANCA
-    stage:  PRIMARIA
-    url:    https://drive.google.com/file/d/1OsZeRd0OczYeYKnQpavb6lvae4CYujzS/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
+[5] SALIDA ALIANZA FRANCESA 1ºB Y 1ºD
+    stage:  1ºESO
+    url:    https://drive.google.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link
+    status: ok (http=200)
+    分类:   ESO / 中学
+    日期:   2026-12-17
+    报名:   原文未说明
+
+[6] SALIDA CASA - CUNA 2026
+    stage:  4ºESO - 1ºBACH
+    url:    https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=sharing
+    status: ok (http=200)
+    分类:   ESO / 中学
+    日期:   2026-12-14
+    报名:   原文未说明
+
+[7] EXAM -LAB 2026/27
+    stage:  1ºBACH PROFICIENCY
+    url:    https://drive.google.com/file/d/1-N3PZQOYmp6mzJbnLDR4LQxiO-5kjTm-/view?usp=drive_link
+    status: ok (http=200)
+    分类:   仅供了解的信息
     日期:   (原文未说明)
     报名:   是
 
-[8] DOCUMENTS /DOCUMENTOS SEMANA BLANCA
-    stage:  PRIMARIA
-    url:    https://drive.google.com/file/d/1U5zpTmbR7M-yzIcI5B9dIGW6xx2XCOMV/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
+[8] RECORDATORIO INSCRIPCION DELF
+    stage:  ESO / BACHILLERATO
+    url:    https://drive.google.com/file/d/1I4xwDDScjTn193ZNcdIAtNxLBGE0Tvfk/view?usp=drive_link
+    status: ok (http=200)
+    分类:   ESO / 中学 / Bachillerato / 高中
     日期:   (原文未说明)
     报名:   是
-
-[9] INSCRIPTION / INSCRIPCION SEMANA BLANCA
-    stage:  PRIMARIA
-    url:    https://drive.google.com/file/d/18OlhN2ZfR9Eh02EYLO9z4joJH4gjVP-4/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
-    日期:   2027-02-11
-    报名:   原文未说明
-
-[10] HOJA DE SALIDA SEMANA BLANCA
-    stage:  PRIMARIA
-    url:    https://drive.google.com/file/d/1v4a-QYnRtVhm2ctJMQlm1pNivt02m-Jp/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
-    日期:   2027-02-11
-    报名:   是
-
-[11] CIRCULAR SEMANA BLANCA
-    stage:  SECUNDARIA
-    url:    https://drive.google.com/file/d/1QpwEMOwnJjXbjoAh1jJrH3NCpypqjamv/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2027-02-14
-    报名:   是
-
-[12] CIRCULAR SEMANA BLANCA
-    stage:  SECUNDARIA
-    url:    https://drive.google.com/file/d/1C6mXGxUJOEk3Mn0hpUFEc7izUcY-AYRo/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2027-02-14
-    报名:   是
-
-[13] PREVENTING ALCOHOL CONSUMTION/
-    stage:  SECUNDARIA
-    url:    https://drive.google.com/file/d/1CnVW3HBBqyhXMg5QVCzPGZl9h0haVOwP/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2026-12-16
-    报名:   原文未说明
