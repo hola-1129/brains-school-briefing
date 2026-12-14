@@ -1,74 +1,26 @@
 School Helper 处理日志
-生成时间: 2026-12-09T18:01:25
-周次:     Semana: 9 de DICIEMBRE 2026  (2026-W50)
-输入 PDF: mzlhbt_Briefing_Semanal.pdf
+生成时间: 2026-12-14T17:00:31
+周次:     (未识别)  (unknown-20261214)
+输入 PDF: kkjtmy_Briefing_Semanal_14_DICIEMBRE_2026.pdf
 
-链接总数:   8
-  下载成功: 8
+链接总数:   2
+  下载成功: 2
   失败/跳过: 0
-LLM 抽取成功: 8
+LLM 抽取成功: 2
 
 ----------------------------------------------------------------------
-[1] NUTRITION & HEALTH
+[1] ÚLTIMO DÍA DE DICIEMBRE 2026
     stage:  GENERAL
-    url:    https://drive.google.com/file/d/1eOnMJrWYUGdPppyQEuK0BclflZc_NklT/view?usp=drive_link
-    status: ok (http=None)
-    分类:   全校通用通知
-    日期:   (原文未说明)
-    报名:   原文未说明
-
-[2] TRIP/EXCURSION MUSEO DE AMERICA
-    stage:  1º PRIMARIA
-    url:    https://drive.google.com/file/d/100SFesTEF-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
-    日期:   2026-12-11
-    报名:   原文未说明
-
-[3] BRITISH BOARDING SCHOOL
-    stage:  5º - 6º PRIMARIA
-    url:    https://drive.google.com/file/d/1g3_3CcOHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link
-    status: ok (http=None)
-    分类:   Primaria / 小学
-    日期:   2027-01-14
-    报名:   原文未说明
-
-[4] SALIDA ALIANZA FRANCESA 1ºA Y 1ºC
-    stage:  1º ESO
-    url:    https://drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2026-12-15
-    报名:   原文未说明
-
-[5] SALIDA ALIANZA FRANCESA 1ºB Y 1ºD
-    stage:  1ºESO
-    url:    https://drive.google.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2026-12-17
-    报名:   原文未说明
-
-[6] SALIDA CASA - CUNA 2026
-    stage:  4ºESO - 1ºBACH
-    url:    https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=sharing
-    status: ok (http=None)
-    分类:   ESO / 中学
-    日期:   2026-12-14
-    报名:   原文未说明
-
-[7] EXAM -LAB 2026/27
-    stage:  1ºBACH PROFICIENCY
-    url:    https://drive.google.com/file/d/1-YbJtRv6YaWEGThUSxCHydEXl7ePmjF9/view?usp=drive_link
+    url:    https://drive.google.com/file/d/1EakXXX78zF5BGTOTZckFK7PrnPU_0Zpi/view?usp=drive_link
     status: ok (http=200)
-    分类:   Bachillerato / 高中
-    日期:   (原文未说明)
-    报名:   是
+    分类:   全校通用通知
+    日期:   2026-12-22
+    报名:   否
 
-[8] RECORDATORIO INSCRIPCION DELF
-    stage:  ESO / BACHILLERATO
-    url:    https://drive.google.com/file/d/1I4xwDDScjTn193ZNcdIAtNxLBGE0Tvfk/view?usp=drive_link
-    status: ok (http=None)
-    分类:   ESO / 中学 / Bachillerato / 高中
-    日期:   (原文未说明)
-    报名:   是
+[2] CIRCULAR RAFAEL ALBERTI
+    stage:  GENERAL
+    url:    https://drive.google.com/file/d/1_tFHCSS8VFBWH4dio2sJ9xZoEUsBibjy/view?usp=drive_link
+    status: ok (http=200)
+    分类:   全校通用通知
+    日期:   2026-12-18
+    报名:   原文未说明

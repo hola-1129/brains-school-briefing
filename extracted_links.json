@@ -1,13 +1,13 @@
 {
-  "week_label": "Semana: 9 de DICIEMBRE 2026",
-  "week_iso": "2026-W50",
+  "week_label": "",
+  "week_iso": "unknown-20261214",
   "items": [
     {
-      "title": "NUTRITION & HEALTH",
+      "title": "ÚLTIMO DÍA DE DICIEMBRE 2026",
       "stage": "GENERAL",
-      "url": "https://drive.google.com/file/d/1eOnMJrWYUGdPppyQEuK0BclflZc_NklT/view?usp=drive_link",
+      "url": "https://drive.google.com/file/d/1EakXXX78zF5BGTOTZckFK7PrnPU_0Zpi/view?usp=drive_link",
       "status": "ok",
-      "http_status": null,
+      "http_status": 200,
       "error": "",
       "categories": [
         "全校通用通知"
@@ -16,95 +16,16 @@
       "extracted": true
     },
     {
-      "title": "TRIP/EXCURSION MUSEO DE AMERICA",
-      "stage": "1º PRIMARIA",
-      "url": "https://drive.google.com/file/d/100SFesTEF-pQRl8lEZj4N9GDiDEXBb6F/view?usp=drive_link",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "Primaria / 小学"
-      ],
-      "parent_action_needed": false,
-      "extracted": true
-    },
-    {
-      "title": "BRITISH BOARDING SCHOOL",
-      "stage": "5º - 6º PRIMARIA",
-      "url": "https://drive.google.com/file/d/1g3_3CcOHtkolPuhKQnD8dE0ygn1K9KKp/view?usp=drive_link",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "Primaria / 小学"
-      ],
-      "parent_action_needed": true,
-      "extracted": true
-    },
-    {
-      "title": "SALIDA ALIANZA FRANCESA 1ºA Y 1ºC",
-      "stage": "1º ESO",
-      "url": "https://drive.google.com/file/d/1LwUywrvqwobTnksXsmp75TFykSHwSJsQ/view?usp=drive_link",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "ESO / 中学"
-      ],
-      "parent_action_needed": false,
-      "extracted": true
-    },
-    {
-      "title": "SALIDA ALIANZA FRANCESA 1ºB Y 1ºD",
-      "stage": "1ºESO",
-      "url": "https://drive.google.com/file/d/1xz0GHT8SNfAx-N0yJEnbYiKghp8XnPpp/view?usp=drive_link",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "ESO / 中学"
-      ],
-      "parent_action_needed": false,
-      "extracted": true
-    },
-    {
-      "title": "SALIDA CASA - CUNA 2026",
-      "stage": "4ºESO - 1ºBACH",
-      "url": "https://drive.google.com/file/d/1y-76vKLHfandakumQDbuNYaIg4qkomng/view?usp=sharing",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "ESO / 中学"
-      ],
-      "parent_action_needed": true,
-      "extracted": true
-    },
-    {
-      "title": "EXAM -LAB 2026/27",
-      "stage": "1ºBACH PROFICIENCY",
-      "url": "https://drive.google.com/file/d/1-YbJtRv6YaWEGThUSxCHydEXl7ePmjF9/view?usp=drive_link",
+      "title": "CIRCULAR RAFAEL ALBERTI",
+      "stage": "GENERAL",
+      "url": "https://drive.google.com/file/d/1_tFHCSS8VFBWH4dio2sJ9xZoEUsBibjy/view?usp=drive_link",
       "status": "ok",
       "http_status": 200,
       "error": "",
       "categories": [
-        "Bachillerato / 高中"
+        "全校通用通知"
       ],
-      "parent_action_needed": true,
-      "extracted": true
-    },
-    {
-      "title": "RECORDATORIO INSCRIPCION DELF",
-      "stage": "ESO / BACHILLERATO",
-      "url": "https://drive.google.com/file/d/1I4xwDDScjTn193ZNcdIAtNxLBGE0Tvfk/view?usp=drive_link",
-      "status": "ok",
-      "http_status": null,
-      "error": "",
-      "categories": [
-        "ESO / 中学",
-        "Bachillerato / 高中"
-      ],
-      "parent_action_needed": true,
+      "parent_action_needed": false,
       "extracted": true
     }
   ]
