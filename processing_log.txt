@@ -1,5 +1,5 @@
 School Helper 处理日志
-生成时间: 2026-12-14T17:00:31
+生成时间: 2026-12-14T17:30:27
 周次:     (未识别)  (unknown-20261214)
 输入 PDF: kkjtmy_Briefing_Semanal_14_DICIEMBRE_2026.pdf
 
@@ -12,7 +12,7 @@ LLM 抽取成功: 2
 [1] ÚLTIMO DÍA DE DICIEMBRE 2026
     stage:  GENERAL
     url:    https://drive.google.com/file/d/1EakXXX78zF5BGTOTZckFK7PrnPU_0Zpi/view?usp=drive_link
-    status: ok (http=200)
+    status: ok (http=None)
     分类:   全校通用通知
     日期:   2026-12-22
     报名:   否
@@ -20,7 +20,7 @@ LLM 抽取成功: 2
 [2] CIRCULAR RAFAEL ALBERTI
     stage:  GENERAL
     url:    https://drive.google.com/file/d/1_tFHCSS8VFBWH4dio2sJ9xZoEUsBibjy/view?usp=drive_link
-    status: ok (http=200)
+    status: ok (http=None)
     分类:   全校通用通知
     日期:   2026-12-18
     报名:   原文未说明

@@ -1,7 +1,7 @@
 # 学校周通知中文家长版
 
 - **周次**: (未识别)  (unknown-20261214)
-- **生成时间**: 2026-12-14 17:00
+- **生成时间**: 2026-12-14 17:30
 - **事项数量**: 2
 
 ## 👨‍👩‍👧‍👦 我家孩子相关（1º Primaria, 4º Primaria, Primaria, Infantil-Primaria, General）
@@ -25,16 +25,18 @@
 - **孩子需要准备什么**: (原文未说明)
 - **是否需要报名/付款**: 否；付款：否
 - **注意事项**: ⚠️ 注意：⚠️ 校车发车时间提前至14:30（原为16:30）；图书馆和所有课外活动当天下午暂停；1月11日（周一）起恢复上课
-- **西语/英语原文关键词**: último día, 22 diciembre 2026, salida 14:15, autobús 14:30, biblioteca cerrada, extraescolares suspendidas
+- **西语/英语原文关键词**: último día, vacaciones de Navidad, salida 14:15, autobús 14:30, biblioteca cerrada, reanudación 11 enero
 - **学校原文链接**: https://drive.google.com/file/d/1EakXXX78zF5BGTOTZckFK7PrnPU_0Zpi/view?usp=drive_link
 
-💡 **学校视角**：履行学期末重要日程告知义务
+💡 **学校视角**：履行学期末安排告知义务
 
 > 原文摘录: We would like to inform you that the last day of school before the Christmas holidays is Tuesday 22nd of December.
 
 We remind you that the students will finish at 2:15pm. The dining service will operate as normal and the school bus service will operate from 2:30pm instead of the usual 4:30pm.
 
 That afternoon, the library will remain closed and all extra-curricular activities will be suspended.
+
+Classes will resume on Monday, 11th January 2027.
 
 ### 2. 【拉斐尔·阿尔贝蒂主题诗歌音乐朗诵会通知】
 - **适用对象**: 全体家长（原文 GENERAL）
